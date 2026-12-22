@@ -79,6 +79,12 @@ All four conditions behaved as expected in Wokwi. The blue music-note indicator 
 
 Detailed results and observations are in [TEST_RESULTS.md](TEST_RESULTS.md).
 
+## Project report
+
+The complete project documentation, including the circuit, operating logic, source code, and four simulation test cases, is available in the formatted PDF report:
+
+[**View / download Smart Room Light Project Report (Black & Gold PDF)**](Smart_Room_Light_Black_Gold.pdf)
+
 ## Run the simulation
 
 1. Open the Wokwi project and select an ESP32 DevKit V1.
@@ -109,6 +115,7 @@ Detailed results and observations are in [TEST_RESULTS.md](TEST_RESULTS.md).
 - `SMART LIGHT/CIRCUIT.png` — circuit screenshot.
 - `SMART LIGHT/TEST1.png` to `TEST4.png` — four test screenshots.
 - `TEST_RESULTS.md` — test matrix, observations, and limitations.
+- `Smart_Room_Light_Black_Gold.pdf` — formatted project report.
 - `README.md` — project overview and setup instructions.
 
 ## Author
