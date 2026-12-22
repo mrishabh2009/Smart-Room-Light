@@ -10,6 +10,12 @@ An ESP32-based room-light automation and motion-alert project built and tested i
 - Serial Monitor output for live light readings, motion state, and room-light state.
 - Four-condition functional test matrix.
 
+## Circuit
+
+The complete Wokwi circuit is shown below.
+
+![Smart Room Light circuit](SMART%20LIGHT/CIRCUIT.png)
+
 ## Components
 
 - ESP32 DevKit V1
@@ -55,6 +61,22 @@ The room LED turns ON only when **darkness AND motion** are both present. The se
 
 All four conditions behaved as expected in Wokwi. The blue music-note indicator was observed when the buzzer tone was active.
 
+### Test 1 — Bright environment, no motion
+
+![Test 1: Bright and no motion](SMART%20LIGHT/TEST1.png)
+
+### Test 2 — Bright environment, motion detected
+
+![Test 2: Bright and motion detected](SMART%20LIGHT/TEST2.png)
+
+### Test 3 — Dark environment, no motion
+
+![Test 3: Dark and no motion](SMART%20LIGHT/TEST3.png)
+
+### Test 4 — Dark environment, motion detected
+
+![Test 4: Dark and motion detected](SMART%20LIGHT/TEST4.png)
+
 Detailed results and observations are in [TEST_RESULTS.md](TEST_RESULTS.md).
 
 ## Run the simulation
@@ -84,6 +106,8 @@ Detailed results and observations are in [TEST_RESULTS.md](TEST_RESULTS.md).
 ## Repository files
 
 - `sketch.ino` — complete ESP32 source code.
+- `SMART LIGHT/CIRCUIT.png` — circuit screenshot.
+- `SMART LIGHT/TEST1.png` to `TEST4.png` — four test screenshots.
 - `TEST_RESULTS.md` — test matrix, observations, and limitations.
 - `README.md` — project overview and setup instructions.
 
